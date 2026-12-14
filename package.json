@@ -1,0 +1,11 @@
+{
+  "name": "classgrid",
+  "version": "1.0.0",
+  "description": "Penyusun jadwal KRS anti-bentrok dengan export kalender .ics untuk mahasiswa.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
